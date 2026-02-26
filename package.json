@@ -9,6 +9,7 @@
     "test": "ng test",
     "serve:ssr:demo-project": "node dist/demo-project/server/server.mjs"
   },
+
   "private": true,
   "packageManager": "npm@11.6.2",
   "dependencies": {
@@ -24,6 +25,7 @@
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
+  
   "devDependencies": {
     "@angular/build": "^21.2.0",
     "@angular/cli": "^21.2.0",
